@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Modélisation et estimation causale en audit — risque d'incendie hospitalier"
+message: "Merci de citer ce dépôt si vous en réutilisez le code ou la méthode."
+type: software
+authors:
+  - family-names: "BENMAKRELOUF"
+    given-names: "Mohamed Raouf"
+license: MIT
+year: 2026
+keywords:
+  - inférence causale
+  - audit interne
+  - g-computation
+  - résultats potentiels
+  - score de propension
+  - E-value
